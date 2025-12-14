@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de retención de clientes para tu negocio. Aumenta tus ventas y fideliza a tus clientes con nuestra solución integral.">
+    <title>ClienteMax - Sistema de Retención de Clientes</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="20" cy="20" r="4" fill="currentColor"/>
+                </svg>
+                <span>ClienteMax</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#problema" class="nav-link">El Problema</a></li>
+                <li><a href="#solucion" class="nav-link">Solución</a></li>
+                <li><a href="#casos" class="nav-link">Casos de Uso</a></li>
+                <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                <li><a href="#precios" class="nav-link">Precios</a></li>
+                <li><a href="#contacto" class="nav-link btn-nav">Contactar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero/Portada -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">Sistema de Retención #1 en México</span>
+                <h1 class="hero-title">
+                    Deja de perder clientes.
+                    <span class="text-gradient">Empieza a fidelizarlos.</span>
+                </h1>
+                <p class="hero-description">
+                    Transforma visitantes ocasionales en clientes leales con nuestro sistema
+                    inteligente de retención. Aumenta tus ventas hasta un 40% con estrategias
+                    probadas y automatizadas.
+                </p>
+                <div class="hero-cta">
+                    <a href="#precios" class="btn btn-primary btn-lg">
+                        <span>Comenzar Ahora</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#solucion" class="btn btn-outline btn-lg">
+                        <svg class="btn-icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polygon points="10,8 16,12 10,16" fill="currentColor"/>
+                        </svg>
+                        <span>Ver Demo</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">2,500+</span>
+                        <span class="stat-label">Negocios Activos</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfacción</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">+40%</span>
+                        <span class="stat-label">Retención Promedio</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-carousel">
+                    <div class="carousel-container" id="heroCarousel">
+                        <div class="carousel-slide active">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop" alt="Cliente satisfecho en tienda" loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="https://images.unsplash.com/photo-1556741533-6e6a62bd8b49?w=600&h=400&fit=crop" alt="Análisis de datos de clientes" loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop" alt="Equipo de trabajo colaborando" loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&h=400&fit=crop" alt="Negocio exitoso" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev" id="carouselPrev" aria-label="Imagen anterior">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M15 18l-6-6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="carousel-dots" id="carouselDots">
+                            <button class="dot active" data-index="0" aria-label="Ir a imagen 1"></button>
+                            <button class="dot" data-index="1" aria-label="Ir a imagen 2"></button>
+                            <button class="dot" data-index="2" aria-label="Ir a imagen 3"></button>
+                            <button class="dot" data-index="3" aria-label="Ir a imagen 4"></button>
+                        </div>
+                        <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente imagen">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 18l6-6-6-6"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-floating-card card-1">
+                    <div class="floating-icon success">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <div class="floating-text">
+                        <span class="floating-title">Cliente Retenido</span>
+                        <span class="floating-subtitle">+$2,450 en compras</span>
+                    </div>
+                </div>
+                <div class="hero-floating-card card-2">
+                    <div class="floating-icon warning">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <div class="floating-text">
+                        <span class="floating-title">Tasa de Retención</span>
+                        <span class="floating-subtitle">87% este mes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#problema" class="scroll-indicator">
+                <span>Descubre más</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M19 12l-7 7-7-7"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Section 2: Problema -->
+    <section id="problema" class="section problem-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">El Problema</span>
+                <h2 class="section-title">Tu negocio está perdiendo clientes cada día</h2>
+                <p class="section-subtitle">
+                    El 68% de los clientes abandonan un negocio porque sienten que no les importa.
+                    Sin una estrategia de retención, estás dejando dinero sobre la mesa.
+                </p>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-visual">
+                    <div class="problem-chart">
+                        <div class="chart-container">
+                            <div class="chart-bar" data-value="68">
+                                <div class="bar-fill"></div>
+                                <span class="bar-label">68%</span>
+                                <span class="bar-text">Clientes que se van por falta de atención</span>
+                            </div>
+                            <div class="chart-bar" data-value="52">
+                                <div class="bar-fill"></div>
+                                <span class="bar-label">52%</span>
+                                <span class="bar-text">Negocios sin estrategia de retención</span>
+                            </div>
+                            <div class="chart-bar" data-value="40">
+                                <div class="bar-fill"></div>
+                                <span class="bar-label">40%</span>
+                                <span class="bar-text">Pérdida de ingresos anuales</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="problem-content">
+                    <div class="problem-card">
+                        <div class="problem-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <div class="problem-info">
+                            <h3>Sin seguimiento efectivo</h3>
+                            <p>Tus clientes compran una vez y nunca vuelven porque no hay comunicación posterior.</p>
+                        </div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <div class="problem-info">
+                            <h3>Competencia agresiva</h3>
+                            <p>Mientras tú no actúas, tus competidores están captando a tus clientes con ofertas.</p>
+                        </div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                        </div>
+                        <div class="problem-info">
+                            <h3>Ingresos inestables</h3>
+                            <p>Depender solo de nuevos clientes es 5x más costoso que retener a los existentes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="problem-cta">
+                <p class="cta-text">
+                    <strong>La buena noticia:</strong> Con las estrategias correctas, puedes recuperar hasta el
+                    <span class="highlight">35% de los clientes perdidos</span> y aumentar tus ingresos significativamente.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Solución -->
+    <section id="solucion" class="section solution-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">La Solución</span>
+                <h2 class="section-title">Un sistema que trabaja por ti 24/7</h2>
+                <p class="section-subtitle">
+                    ClienteMax automatiza todo el proceso de retención para que tú te enfoques
+                    en lo que mejor sabes hacer: atender a tus clientes.
+                </p>
+            </div>
+            <div class="solution-flow">
+                <div class="flow-diagram">
+                    <!-- Step 1 -->
+                    <div class="flow-step" data-step="1">
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </div>
+                        <div class="step-content">
+                            <h3>Captura</h3>
+                            <p>Registra automáticamente los datos de tus clientes en cada visita</p>
+                        </div>
+                        <div class="step-number">01</div>
+                    </div>
+
+                    <div class="flow-connector">
+                        <svg viewBox="0 0 100 20" preserveAspectRatio="none">
+                            <path d="M0 10 L90 10 L85 5 M90 10 L85 15" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="flow-step" data-step="2">
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                            </svg>
+                        </div>
+                        <div class="step-content">
+                            <h3>Analiza</h3>
+                            <p>Identifica patrones de comportamiento y preferencias de compra</p>
+                        </div>
+                        <div class="step-number">02</div>
+                    </div>
+
+                    <div class="flow-connector">
+                        <svg viewBox="0 0 100 20" preserveAspectRatio="none">
+                            <path d="M0 10 L90 10 L85 5 M90 10 L85 15" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="flow-step" data-step="3">
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13"/>
+                                <path d="M22 2L15 22L11 13L2 9L22 2Z"/>
+                            </svg>
+                        </div>
+                        <div class="step-content">
+                            <h3>Comunica</h3>
+                            <p>Envía mensajes personalizados en el momento perfecto</p>
+                        </div>
+                        <div class="step-number">03</div>
+                    </div>
+
+                    <div class="flow-connector">
+                        <svg viewBox="0 0 100 20" preserveAspectRatio="none">
+                            <path d="M0 10 L90 10 L85 5 M90 10 L85 15" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="flow-step" data-step="4">
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                                <polyline points="17 6 23 6 23 12"/>
+                            </svg>
+                        </div>
+                        <div class="step-content">
+                            <h3>Fideliza</h3>
+                            <p>Convierte clientes ocasionales en embajadores de tu marca</p>
+                        </div>
+                        <div class="step-number">04</div>
+                    </div>
+                </div>
+            </div>
+            <div class="solution-features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                            <line x1="16" y1="2" x2="16" y2="6"/>
+                            <line x1="8" y1="2" x2="8" y2="6"/>
+                            <line x1="3" y1="10" x2="21" y2="10"/>
+                        </svg>
+                    </div>
+                    <h4>Recordatorios Automáticos</h4>
+                    <p>Programa citas, ofertas especiales y fechas importantes sin esfuerzo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 20V10"/>
+                            <path d="M18 20V4"/>
+                            <path d="M6 20v-4"/>
+                        </svg>
+                    </div>
+                    <h4>Reportes en Tiempo Real</h4>
+                    <p>Visualiza el rendimiento de tu negocio con métricas claras y accionables.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                        </svg>
+                    </div>
+                    <h4>Multi-Canal</h4>
+                    <p>WhatsApp, SMS, Email - llega a tus clientes donde prefieran estar.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                        </svg>
+                    </div>
+                    <h4>Personalización Total</h4>
+                    <p>Adapta cada mensaje y oferta según el historial de cada cliente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Casos de Uso -->
+    <section id="casos" class="section cases-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Casos de Uso</span>
+                <h2 class="section-title">Funciona para cualquier tipo de negocio</h2>
+                <p class="section-subtitle">
+                    Más de 2,500 negocios de diferentes industrias ya confían en ClienteMax
+                    para mantener a sus clientes regresando una y otra vez.
+                </p>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-image">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=300&fit=crop" alt="Interior de restaurante moderno" loading="lazy">
+                        <div class="case-overlay">
+                            <span class="case-stat">+45% clientes recurrentes</span>
+                        </div>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                                <line x1="6" y1="1" x2="6" y2="4"/>
+                                <line x1="10" y1="1" x2="10" y2="4"/>
+                                <line x1="14" y1="1" x2="14" y2="4"/>
+                            </svg>
+                        </div>
+                        <h3>Restaurantes</h3>
+                        <p>Envía promociones en días lentos, recuerda cumpleaños y crea programas de lealtad que funcionan.</p>
+                        <ul class="case-features">
+                            <li>Reservaciones automatizadas</li>
+                            <li>Ofertas por día de la semana</li>
+                            <li>Programa de puntos</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-image">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=400&h=300&fit=crop" alt="Clínica dental moderna" loading="lazy">
+                        <div class="case-overlay">
+                            <span class="case-stat">-60% citas perdidas</span>
+                        </div>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </div>
+                        <h3>Clínicas</h3>
+                        <p>Reduce las inasistencias con recordatorios automáticos y mantén un seguimiento post-consulta efectivo.</p>
+                        <ul class="case-features">
+                            <li>Recordatorios de citas</li>
+                            <li>Seguimiento post-consulta</li>
+                            <li>Campañas de salud preventiva</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-image">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&h=300&fit=crop" alt="Salón de belleza elegante" loading="lazy">
+                        <div class="case-overlay">
+                            <span class="case-stat">+38% frecuencia de visitas</span>
+                        </div>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                                <line x1="9" y1="9" x2="9.01" y2="9"/>
+                                <line x1="15" y1="9" x2="15.01" y2="9"/>
+                            </svg>
+                        </div>
+                        <h3>Salones de Belleza</h3>
+                        <p>Recuerda a tus clientes cuándo es tiempo de su próximo corte o tratamiento.</p>
+                        <ul class="case-features">
+                            <li>Recordatorios de servicio</li>
+                            <li>Promociones estacionales</li>
+                            <li>Sistema de referidos</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-image">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop" alt="Gimnasio moderno" loading="lazy">
+                        <div class="case-overlay">
+                            <span class="case-stat">-35% cancelaciones</span>
+                        </div>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6.5 6.5L17.5 17.5"/>
+                                <path d="M6.5 6.5l-3 3 1 1 3-3"/>
+                                <path d="M17.5 17.5l3-3-1-1-3 3"/>
+                                <path d="M17.5 6.5L6.5 17.5"/>
+                                <path d="M17.5 6.5l3 3-1 1-3-3"/>
+                                <path d="M6.5 17.5l-3-3 1-1 3 3"/>
+                            </svg>
+                        </div>
+                        <h3>Gimnasios</h3>
+                        <p>Motiva a tus miembros a seguir entrenando y reduce las cancelaciones de membresías.</p>
+                        <ul class="case-features">
+                            <li>Recordatorios de entrenamiento</li>
+                            <li>Seguimiento de progreso</li>
+                            <li>Renovaciones automáticas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Testimonios -->
+    <section id="testimonios" class="section testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimonios</span>
+                <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+                <p class="section-subtitle">
+                    Escucha directamente de dueños de negocios como tú que han transformado
+                    su relación con sus clientes.
+                </p>
+            </div>
+            <div class="testimonials-container">
+                <div class="testimonial-video-main">
+                    <div class="video-wrapper">
+                        <div class="video-placeholder" id="mainVideoPlaceholder">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=450&fit=crop" alt="Video testimonial" loading="lazy">
+                            <button class="play-button" id="playMainVideo" aria-label="Reproducir video">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon points="5,3 19,12 5,21"/>
+                                </svg>
+                            </button>
+                            <div class="video-duration">3:45</div>
+                        </div>
+                        <div class="video-player" id="mainVideoPlayer" style="display: none;">
+                            <!-- Video will be embedded here by client -->
+                            <video controls poster="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=450&fit=crop">
+                                <source src="#" type="video/mp4">
+                                Tu navegador no soporta el elemento de video.
+                            </video>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop" alt="Carlos Mendoza" class="author-avatar">
+                            <div class="author-details">
+                                <h4>Carlos Mendoza</h4>
+                                <p>Dueño de Restaurante "El Buen Sabor"</p>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            "Desde que implementamos ClienteMax, nuestros clientes regresan con más frecuencia.
+                            El sistema de recordatorios automáticos nos ha ayudado a llenar mesas en días que
+                            antes estaban vacíos."
+                        </blockquote>
+                    </div>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                        </div>
+                        <p class="testimonial-text">
+                            "La reducción en citas perdidas fue inmediata. Mis pacientes agradecen los recordatorios
+                            y yo agradezco tener un consultorio más organizado."
+                        </p>
+                        <div class="testimonial-author-small">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=50&h=50&fit=crop" alt="Dra. María González" class="author-avatar-small">
+                            <div>
+                                <strong>Dra. María González</strong>
+                                <span>Clínica Dental Sonrisas</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                        </div>
+                        <p class="testimonial-text">
+                            "Mis clientas reciben recordatorios de su próximo corte y tratamiento. Las visitas
+                            aumentaron un 38% en solo 3 meses."
+                        </p>
+                        <div class="testimonial-author-small">
+                            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=50&h=50&fit=crop" alt="Laura Ramírez" class="author-avatar-small">
+                            <div>
+                                <strong>Laura Ramírez</strong>
+                                <span>Salón Belle Femme</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9"/></svg>
+                        </div>
+                        <p class="testimonial-text">
+                            "El seguimiento automático motivó a nuestros miembros a no abandonar sus rutinas.
+                            Las cancelaciones bajaron considerablemente."
+                        </p>
+                        <div class="testimonial-author-small">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50&h=50&fit=crop" alt="Roberto Torres" class="author-avatar-small">
+                            <div>
+                                <strong>Roberto Torres</strong>
+                                <span>Gym PowerFit</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Precios -->
+    <section id="precios" class="section pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Precios</span>
+                <h2 class="section-title">Planes que se adaptan a tu negocio</h2>
+                <p class="section-subtitle">
+                    Sin contratos a largo plazo. Cancela cuando quieras.
+                    Todos los planes incluyen soporte técnico y actualizaciones.
+                </p>
+            </div>
+            <div class="pricing-toggle">
+                <span class="toggle-label" data-period="monthly">Mensual</span>
+                <button class="toggle-switch" id="pricingToggle" aria-label="Cambiar entre precios mensuales y anuales">
+                    <span class="toggle-slider"></span>
+                </button>
+                <span class="toggle-label" data-period="annual">Anual <span class="discount-badge">-20%</span></span>
+            </div>
+            <div class="pricing-grid">
+                <!-- Plan Básico -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Básico</h3>
+                        <p class="plan-description">Ideal para negocios que inician</p>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount" data-monthly="299" data-annual="239">299</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Hasta 500 clientes</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>1,000 mensajes/mes</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Email y SMS</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Reportes básicos</span>
+                        </li>
+                        <li class="disabled">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            <span>WhatsApp</span>
+                        </li>
+                        <li class="disabled">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            <span>Automatizaciones avanzadas</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline btn-block">Comenzar Prueba</a>
+                </div>
+
+                <!-- Plan Profesional -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Más Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Profesional</h3>
+                        <p class="plan-description">Para negocios en crecimiento</p>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount" data-monthly="599" data-annual="479">599</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Hasta 2,000 clientes</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>5,000 mensajes/mes</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Email, SMS y WhatsApp</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Reportes avanzados</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Automatizaciones avanzadas</span>
+                        </li>
+                        <li class="disabled">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            <span>API personalizada</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-primary btn-block">Comenzar Prueba</a>
+                </div>
+
+                <!-- Plan Empresarial -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Empresarial</h3>
+                        <p class="plan-description">Para empresas establecidas</p>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount" data-monthly="999" data-annual="799">999</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Hasta 10,000 clientes</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>20,000 mensajes/mes</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Todos los canales</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Reportes personalizados</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Automatizaciones ilimitadas</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>API personalizada</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline btn-block">Comenzar Prueba</a>
+                </div>
+
+                <!-- Plan Corporativo -->
+                <div class="pricing-card enterprise">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Corporativo</h3>
+                        <p class="plan-description">Soluciones a la medida</p>
+                        <div class="plan-price custom">
+                            <span class="custom-text">Personalizado</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Clientes ilimitados</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Mensajes ilimitados</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Todos los canales</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Soporte dedicado 24/7</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Integraciones personalizadas</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>SLA garantizado</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline btn-block">Contactar Ventas</a>
+                </div>
+            </div>
+            <div class="pricing-guarantee">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <polyline points="9 12 11 14 15 10"/>
+                </svg>
+                <p><strong>Garantía de 30 días:</strong> Si no ves resultados en el primer mes, te devolvemos tu dinero. Sin preguntas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Footer -->
+    <footer id="contacto" class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="4" fill="currentColor"/>
+                        </svg>
+                        <span>ClienteMax</span>
+                    </a>
+                    <p class="footer-tagline">
+                        El sistema de retención de clientes más completo para hacer crecer tu negocio.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Producto</h4>
+                        <ul>
+                            <li><a href="#solucion">Características</a></li>
+                            <li><a href="#precios">Precios</a></li>
+                            <li><a href="#casos">Casos de Uso</a></li>
+                            <li><a href="#">Integraciones</a></li>
+                            <li><a href="#">API</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Empresa</h4>
+                        <ul>
+                            <li><a href="#">Sobre Nosotros</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Carreras</a></li>
+                            <li><a href="#">Prensa</a></li>
+                            <li><a href="#">Partners</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Soporte</h4>
+                        <ul>
+                            <li><a href="#">Centro de Ayuda</a></li>
+                            <li><a href="#">Documentación</a></li>
+                            <li><a href="#">Comunidad</a></li>
+                            <li><a href="#">Estado del Sistema</a></li>
+                            <li><a href="#">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacidad</a></li>
+                            <li><a href="#">Términos</a></li>
+                            <li><a href="#">Cookies</a></li>
+                            <li><a href="#">Licencias</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <div class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                    <span>contacto@clientemax.com</span>
+                </div>
+                <div class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span>+52 (55) 1234-5678</span>
+                </div>
+                <div class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    <span>Ciudad de México, México</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ClienteMax. Todos los derechos reservados.</p>
+                <div class="footer-badges">
+                    <span class="badge">SSL Seguro</span>
+                    <span class="badge">GDPR Compliant</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
